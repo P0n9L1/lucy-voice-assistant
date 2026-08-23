@@ -1,0 +1,27 @@
+# Модели и большие бинарники (не пушим в git)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Vosk-модель (скачивается отдельно)
+vosk-model-*/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Адаптер LoRA (веса)
+lucy_adapter/
+
+# Colab / Drive
+drive/
+colabpart.ipynb
+
+# Секреты
+.env
+*.key
